@@ -2,6 +2,6 @@
 
 int main(){
 	printf("Hello World\n");
-	printf("I am Alive\n");
+	printf("I am Dead\n");
 	return 0;
 }
